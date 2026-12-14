@@ -1,6 +1,244 @@
 {
-  "ultima_actualizacion": "2026-12-07T14:32:50.836273+00:00",
+  "ultima_actualizacion": "2026-12-14T15:04:23.212026+00:00",
   "ediciones": [
+    {
+      "id": "2026-12-14",
+      "publicada": "2026-12-14",
+      "titulo": "Diseño, materia y futuro",
+      "noticias": [
+        {
+          "titulo": "A Furniture Design Classic: This Stunning C-115 Armchair",
+          "medio": "Core77",
+          "url": "https://www.core77.com/posts/146372/A-Furniture-Design-Classic-This-Stunning-C-115-Armchair",
+          "fecha": "2026-12-11",
+          "resumen": "You could be forgiven for assuming this chair was designed by Santiago Calatrava after a vacation in Asia.             In fact this C-115 Armchair was designed over 60 years ago, by Japanese industrial designer Katsuhei Toyoguchi.",
+          "idioma_original": "en",
+          "titulo_original": "A Furniture Design Classic: This Stunning C-115 Armchair",
+          "resumen_original": "You could be forgiven for assuming this chair was designed by Santiago Calatrava after a vacation in Asia.             In fact this C-115 Armchair was designed over 60 years ago, by Japanese industrial designer Katsuhei Toyoguchi.",
+          "titulo_es": "Un clásico del diseño de mobiliario: el impresionante sillón C-115",
+          "resumen_es": "Sería comprensible que pensara que esta silla la diseñó Santiago Calatrava tras unas vacaciones en Asia.             De hecho, este sillón C-115 fue diseñado hace más de 60 años por el diseñador industrial japonés Katsuhei Toyoguchi.",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "4d08f656195f"
+          }
+        },
+        {
+          "titulo": "Fair and The Hudson Company Bring Hudson Valley Craft to Los Angeles",
+          "medio": "Design Milk",
+          "url": "https://design-milk.com/fair-hudson-company-los-angeles-showroom/",
+          "fecha": "2026-12-11",
+          "resumen": "The shared showroom explores the relationship between architectural materials, handcrafted furniture, and California living",
+          "idioma_original": "en",
+          "titulo_original": "Fair and The Hudson Company Bring Hudson Valley Craft to Los Angeles",
+          "resumen_original": "The shared showroom explores the relationship between architectural materials, handcrafted furniture, and California living",
+          "titulo_es": "Fair y The Hudson Company llevan la artesanía del valle del Hudson a Los Ángeles",
+          "resumen_es": "El espacio de exposición compartido explora la relación entre los materiales arquitectónicos, los muebles artesanales y el estilo de vida californiano.",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "f15b71ebeb9d"
+          }
+        },
+        {
+          "titulo": "The Most Widely-Distributed Package Design of All Time?",
+          "medio": "Core77",
+          "url": "https://www.core77.com/posts/146369/The-Most-Widely-Distributed-Package-Design-of-All-Time",
+          "fecha": "2026-12-10",
+          "resumen": "Yakult is a probiotic drink made of fermented milk. It was invented by Japanese microbiologist Minoru Shirota just over a century ago.      From the 1930s to the 1960s, it was sold in glass bottles that were collected and reused; ",
+          "idioma_original": "en",
+          "titulo_original": "The Most Widely-Distributed Package Design of All Time?",
+          "resumen_original": "Yakult is a probiotic drink made of fermented milk. It was invented by Japanese microbiologist Minoru Shirota just over a century ago.      From the 1930s to the 1960s, it was sold in glass bottles that were collected and reused; ",
+          "titulo_es": "¿El diseño de envase más extendido de todos los tiempos?",
+          "resumen_es": "Yakult es una bebida probiótica elaborada con leche fermentada. La inventó el microbiólogo japonés Minoru Shirota hace poco más de un siglo.      Desde la década de 1930 hasta la de 1960, se vendía en botellas de vidrio que se recogían y reutilizaban;",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "f15b71ebeb9d"
+          }
+        },
+        {
+          "titulo": "A 1951 Reference Book for Midcentury Furniture Designers",
+          "medio": "Core77",
+          "url": "https://www.core77.com/posts/146312/A-1951-Reference-Book-for-Midcentury-Furniture-Designers",
+          "fecha": "2026-12-07",
+          "resumen": "In the 1930s and '40s, Italian industrial designer Mario dal Fabbro worked as a furniture designer in Milan. He also wrote for Italian design magazines  Domus  and  Stile.  In 1948 he moved to the US, counting Knoll among his clie",
+          "idioma_original": "en",
+          "titulo_original": "A 1951 Reference Book for Midcentury Furniture Designers",
+          "resumen_original": "In the 1930s and '40s, Italian industrial designer Mario dal Fabbro worked as a furniture designer in Milan. He also wrote for Italian design magazines  Domus  and  Stile.  In 1948 he moved to the US, counting Knoll among his clie",
+          "titulo_es": "Un libro de referencia de 1951 para diseñadores de muebles de mediados de siglo",
+          "resumen_es": "En las décadas de 1930 y 1940, el diseñador industrial italiano Mario dal Fabbro trabajó como diseñador de muebles en Milán. También escribió para las revistas italianas de diseño  Domus  y  Stile.  En 1948 se trasladó a Estados Unidos, contando con Knoll entre sus clientes.",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "4d08f656195f"
+          }
+        },
+        {
+          "titulo": "V&A Biocolour exhibition celebrates natural alternatives to toxic industrial colourants",
+          "medio": "Dezeen",
+          "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
+          "fecha": "2026-12-11",
+          "resumen": "Mycelium tiles grown from fungus and a bold pink textile coloured by dye extracted from red seaweed are amongst the naturally dyed objects on display as part of the V&A's Biocolour exhibition in London.  The exhibition aims to spo",
+          "idioma_original": "en",
+          "titulo_original": "V&A Biocolour exhibition celebrates natural alternatives to toxic industrial colourants",
+          "resumen_original": "Mycelium tiles grown from fungus and a bold pink textile coloured by dye extracted from red seaweed are amongst the naturally dyed objects on display as part of the V&A's Biocolour exhibition in London.  The exhibition aims to spo",
+          "titulo_es": "La exposición Biocolour del V&A celebra las alternativas naturales a los colorantes industriales tóxicos",
+          "resumen_es": "Entre los objetos teñidos de forma natural que se exponen en la exposición Biocolour del V&A de Londres se encuentran baldosas de micelio cultivadas a partir de hongos y un tejido de un llamativo color rosa teñido con un tinte extraído de algas rojas.  La exposición tiene como objetivo",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "f15b71ebeb9d"
+          }
+        },
+        {
+          "titulo": "Narbutas' Dezeen Showroom products aim to enhance workplaces",
+          "medio": "Dezeen",
+          "url": "https://www.dezeen.com/2026/12/10/narbutas-office-workplace-furniture-seating-tables-dezeen-showroom/",
+          "fecha": "2026-12-10",
+          "resumen": "Lithuanian office furniture brand Narbutas has listed four of its products on Dezeen Showroom throughout 2026, including seating and acoustic panels for workplaces. Narbutas worked with Italian studio Orlandini Design on its Kopa ",
+          "idioma_original": "en",
+          "titulo_original": "Narbutas' Dezeen Showroom products aim to enhance workplaces",
+          "resumen_original": "Lithuanian office furniture brand Narbutas has listed four of its products on Dezeen Showroom throughout 2026, including seating and acoustic panels for workplaces. Narbutas worked with Italian studio Orlandini Design on its Kopa ",
+          "titulo_es": "Los productos de Narbutas en Dezeen Showroom tienen como objetivo mejorar los lugares de trabajo",
+          "resumen_es": "La marca lituana de mobiliario de oficina Narbutas ha anunciado que presentará cuatro de sus productos en Dezeen Showroom a lo largo de 2026, incluidos asientos y paneles acústicos para lugares de trabajo. Narbutas colaboró con el estudio italiano Orlandini Design en su Kopa.",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "f15b71ebeb9d"
+          }
+        },
+        {
+          "titulo": "Dezeen selects 12 innovative designs from Design Miami 2026",
+          "medio": "Dezeen",
+          "url": "https://www.dezeen.com/2026/12/08/dezeen-selects-12-designs-from-design-miami-2026/",
+          "fecha": "2026-12-08",
+          "resumen": "From steel structures and wheels affixed to classic plastic chairs to finely crafted sculptural furniture, Design Miami 2026 offered a glimpse of the US's collectible design scene.  \n The post  Dezeen selects 12 innovative designs",
+          "idioma_original": "en",
+          "titulo_original": "Dezeen selects 12 innovative designs from Design Miami 2026",
+          "resumen_original": "From steel structures and wheels affixed to classic plastic chairs to finely crafted sculptural furniture, Design Miami 2026 offered a glimpse of the US's collectible design scene.  \n The post  Dezeen selects 12 innovative designs",
+          "titulo_es": "Dezeen selecciona 12 diseños innovadores de Design Miami 2026",
+          "resumen_es": "Desde estructuras de acero y ruedas fijadas a sillas de plástico clásicas hasta muebles escultóricos de gran calidad, Design Miami 2026 ofreció una muestra del panorama del diseño de colección de Estados Unidos.  \n La publicación  Dezeen selecciona 12 diseños innovadores",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "f15b71ebeb9d"
+          }
+        },
+        {
+          "titulo": "King Living Designs Furniture Worth Keeping",
+          "medio": "Design Milk",
+          "url": "https://design-milk.com/king-living-designs-furniture-worth-keeping/",
+          "fecha": "2026-12-10",
+          "resumen": "Celebrating its 50th anniversary next year, the Australian furniture brand is still as committed to adaptability, repair, and renewal as ever",
+          "idioma_original": "en",
+          "titulo_original": "King Living Designs Furniture Worth Keeping",
+          "resumen_original": "Celebrating its 50th anniversary next year, the Australian furniture brand is still as committed to adaptability, repair, and renewal as ever",
+          "titulo_es": "King Living diseña muebles que merecen la pena conservar",
+          "resumen_es": "La marca australiana de muebles, que celebrará su 50.º aniversario el año que viene, sigue estando tan comprometida como siempre con la adaptabilidad, la reparación y la renovación.",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "4d08f656195f"
+          }
+        }
+      ],
+      "papers": [
+        {
+          "categoria": "Industrial",
+          "titulo": "Design for the Real World — Victor Papanek",
+          "url": "https://www.worldcat.org/search?q=Design+for+the+Real+World+Victor+Papanek"
+        },
+        {
+          "categoria": "UX",
+          "titulo": "Why You Only Need to Test with 5 Users",
+          "url": "https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/"
+        },
+        {
+          "categoria": "Sostenibilidad",
+          "titulo": "A New Textiles Economy",
+          "url": "https://www.ellenmacarthurfoundation.org/a-new-textiles-economy"
+        }
+      ],
+      "tutoriales": [
+        {
+          "id": "fusion-bloque-2026",
+          "herramienta": "Fusion",
+          "titulo": "Modelar un bloque 3D con extrusión, vaciado y redondeos",
+          "creador": "Product Design Online",
+          "fecha": "2026-03-10",
+          "idioma": "en",
+          "nivel": "Inicial",
+          "duracion": "20 min aprox.",
+          "objetivo": "Utiliza bocetos, extrusión, patrón rectangular, Shell y Fillet.",
+          "reto": "Diseña una caja modular de 60 × 40 × 25 mm y crea una segunda versión cambiando parámetros.",
+          "url": "https://www.youtube.com/watch?v=4G2E_DqQteM",
+          "video_id": "4G2E_DqQteM",
+          "tipo": "video"
+        },
+        {
+          "id": "rhino-fachada-2026",
+          "herramienta": "Rhino / Grasshopper",
+          "titulo": "Construir una superficie con patrón paramétrico",
+          "creador": "Architutors",
+          "fecha": "2026-05-19",
+          "idioma": "en",
+          "nivel": "Intermedio",
+          "duracion": "15 min aprox.",
+          "objetivo": "Crea patrones paramétricos usando curvas atractoras y controla sus parámetros.",
+          "reto": "Convierte el patrón en un panel de ventilación de 20 × 20 cm, con dos grados de apertura.",
+          "url": "https://www.youtube.com/watch?v=RrQcN98w3j8",
+          "video_id": "RrQcN98w3j8",
+          "tipo": "video"
+        },
+        {
+          "id": "affinity-raw-2025",
+          "herramienta": "Affinity Photo",
+          "titulo": "Revelar una fotografía RAW con ajustes y máscaras",
+          "creador": "Practical Affinity",
+          "fecha": "2025-01-13",
+          "idioma": "en",
+          "nivel": "Intermedio",
+          "duracion": "Tutorial puntual",
+          "objetivo": "Mejora luz y color con superposiciones, máscaras y herramientas de revelado.",
+          "reto": "Edita una fotografía de un prototipo con dos zonas de exposición y compara el antes y después.",
+          "url": "https://www.youtube.com/watch?v=zmgLvaBsLcc",
+          "video_id": "zmgLvaBsLcc",
+          "tipo": "video"
+        },
+        {
+          "id": "affinity-logo-2025",
+          "herramienta": "Affinity Designer",
+          "titulo": "Crear un logotipo-emblema con vectores y texto",
+          "creador": "Design Made Simple",
+          "fecha": "2025-02-21",
+          "idioma": "en",
+          "nivel": "Inicial",
+          "duracion": "17 min",
+          "objetivo": "Combina figuras vectoriales y texto para desarrollar un emblema.",
+          "reto": "Diseña un emblema para una colección de objetos con dos colores y prepara una versión monocroma.",
+          "url": "https://www.youtube.com/watch?v=B69bLxIODcg",
+          "tipo": "video",
+          "video_id": "B69bLxIODcg"
+        },
+        {
+          "id": "blender-nodos-2026",
+          "herramienta": "Blender",
+          "titulo": "Crear paisajes paramétricos con Geometry Nodes",
+          "creador": "Ryan King Art",
+          "fecha": "2026-05-14",
+          "idioma": "en",
+          "nivel": "Intermedio",
+          "duracion": "30 min aprox.",
+          "objetivo": "Construye un terreno procedural con controles ajustables y variaciones del patrón.",
+          "reto": "Genera tres relieves diferentes y adapta uno como textura conceptual para un empaque.",
+          "url": "https://www.youtube.com/watch?v=5avrqTMYOCs",
+          "video_id": "5avrqTMYOCs",
+          "tipo": "video"
+        }
+      ],
+      "tipo": "Selección automática de fuentes RSS; sin validación editorial humana"
+    },
     {
       "id": "2026-12-07",
       "publicada": "2026-12-07",
