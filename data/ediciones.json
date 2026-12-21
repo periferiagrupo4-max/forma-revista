@@ -1,6 +1,244 @@
 {
-  "ultima_actualizacion": "2026-12-14T15:04:23.212026+00:00",
+  "ultima_actualizacion": "2026-12-21T14:12:03.469243+00:00",
   "ediciones": [
+    {
+      "id": "2026-12-21",
+      "publicada": "2026-12-21",
+      "titulo": "Diseño, materia y futuro",
+      "noticias": [
+        {
+          "titulo": "from recyclable aluminum to architectural ceramics, spanish design sheds the idea of materials as neutral surfaces",
+          "medio": "designboom",
+          "url": "https://www.designboom.com/design/recyclable-aluminum-architectural-ceramics-spanish-design-surfaces/",
+          "fecha": "2026-12-18",
+          "resumen": "across international design calendars, spanish brands in 2026 are exploring new applications for familiar materials, bridging sustainability, thoughtful production, and changing architectural demands. \n The post  from recyclable a",
+          "idioma_original": "en",
+          "titulo_original": "from recyclable aluminum to architectural ceramics, spanish design sheds the idea of materials as neutral surfaces",
+          "resumen_original": "across international design calendars, spanish brands in 2026 are exploring new applications for familiar materials, bridging sustainability, thoughtful production, and changing architectural demands. \n The post  from recyclable a",
+          "titulo_es": "Desde el aluminio reciclable hasta la cerámica arquitectónica, el diseño español rompe con la idea de los materiales como superficies neutras.",
+          "resumen_es": "En los calendarios internacionales de diseño, las marcas españolas explorarán en 2026 nuevas aplicaciones para materiales conocidos, combinando la sostenibilidad, una producción responsable y las cambiantes demandas arquitectónicas. \n La publicación  de reciclable a",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "4b03b8d13308"
+          }
+        },
+        {
+          "titulo": "Best Digital Fabrication Projects of 2026",
+          "medio": "Core77",
+          "url": "https://www.core77.com/posts/146409/Best-Digital-Fabrication-Projects-of-2026",
+          "fecha": "2026-12-17",
+          "resumen": "It's funny to think that during 3D printing's ascendancy, years ago, it and digital fabrication were referred to as \"rapid prototyping.\" The thought was that digital production methods would solely be for prototyping purposes, the",
+          "idioma_original": "en",
+          "titulo_original": "Best Digital Fabrication Projects of 2026",
+          "resumen_original": "It's funny to think that during 3D printing's ascendancy, years ago, it and digital fabrication were referred to as \"rapid prototyping.\" The thought was that digital production methods would solely be for prototyping purposes, the",
+          "titulo_es": "Los mejores proyectos de fabricación digital de 2026",
+          "resumen_es": "Resulta curioso pensar que, durante el auge de la impresión 3D, hace años, tanto a ella como a la fabricación digital se las denominaba «prototipado rápido». La idea era que los métodos de producción digital se utilizarían únicamente para crear prototipos,",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "6b495ba4761b"
+          }
+        },
+        {
+          "titulo": "40 Examples of Designers Re-Thinking Furniture in 2026",
+          "medio": "Core77",
+          "url": "https://www.core77.com/posts/146423/40-Examples-of-Designers-Re-Thinking-Furniture-in-2026",
+          "fecha": "2026-12-21",
+          "resumen": "It's always fun to watch designers re-think furniture forms that have been firmly established for centuries.  Is that really the best shape? Can I improve their function or utility? Why are they made out of material X rather than ",
+          "idioma_original": "en",
+          "titulo_original": "40 Examples of Designers Re-Thinking Furniture in 2026",
+          "resumen_original": "It's always fun to watch designers re-think furniture forms that have been firmly established for centuries.  Is that really the best shape? Can I improve their function or utility? Why are they made out of material X rather than ",
+          "titulo_es": "40 ejemplos de diseñadores que reinventan los muebles en 2026",
+          "resumen_es": "Siempre es divertido ver cómo los diseñadores replantean formas de muebles que llevan siglos firmemente establecidas.  ¿Es realmente esa la mejor forma? ¿Puedo mejorar su función o utilidad? ¿Por qué están hechos de material X en lugar de...?",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "3d6c056862fd"
+          }
+        },
+        {
+          "titulo": "Design for a Low-Cost Manual Washing Machine Impacts Over 100,000 People",
+          "medio": "Core77",
+          "url": "https://www.core77.com/posts/145707/Design-for-a-Low-Cost-Manual-Washing-Machine-Impacts-Over-100000-People",
+          "fecha": "2026-12-17",
+          "resumen": "British engineer Dr. Navjot Sawhney formerly worked at Dyson as a Cost Engineer, fine-tuning both the BOM and manufacturing methods to keep costs down. He then signed up for  Engineers Without Borders , which had him do a stint in",
+          "idioma_original": "en",
+          "titulo_original": "Design for a Low-Cost Manual Washing Machine Impacts Over 100,000 People",
+          "resumen_original": "British engineer Dr. Navjot Sawhney formerly worked at Dyson as a Cost Engineer, fine-tuning both the BOM and manufacturing methods to keep costs down. He then signed up for  Engineers Without Borders , which had him do a stint in",
+          "titulo_es": "El diseño de una lavadora manual de bajo coste beneficia a más de 100 000 personas",
+          "resumen_es": "El ingeniero británico Dr. Navjot Sawhney trabajó anteriormente en Dyson como ingeniero de costes, perfeccionando tanto la lista de materiales como los métodos de fabricación para mantener bajos los costes. Posteriormente, se apuntó a  Engineers Without Borders , lo que le llevó a trabajar durante una temporada en",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "6b495ba4761b"
+          }
+        },
+        {
+          "titulo": "V&A Biocolour exhibition celebrates natural alternatives to toxic industrial colourants",
+          "medio": "Dezeen",
+          "url": "https://www.dezeen.com/2026/12/11/va-biocolour-exhibition-natural-alternatives-toxic-industrial-colourants/",
+          "fecha": "2026-12-11",
+          "resumen": "Mycelium tiles grown from fungus and a bold pink textile coloured by dye extracted from red seaweed are amongst the naturally dyed objects on display as part of the V&A's Biocolour exhibition in London.  The exhibition aims to spo",
+          "idioma_original": "en",
+          "titulo_original": "V&A Biocolour exhibition celebrates natural alternatives to toxic industrial colourants",
+          "resumen_original": "Mycelium tiles grown from fungus and a bold pink textile coloured by dye extracted from red seaweed are amongst the naturally dyed objects on display as part of the V&A's Biocolour exhibition in London.  The exhibition aims to spo",
+          "titulo_es": "La exposición Biocolour del V&A celebra las alternativas naturales a los colorantes industriales tóxicos",
+          "resumen_es": "Entre los objetos teñidos de forma natural que se exponen en la exposición Biocolour del V&A de Londres se encuentran baldosas de micelio cultivadas a partir de hongos y un tejido de un llamativo color rosa teñido con un tinte extraído de algas rojas.  La exposición tiene como objetivo",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "6b495ba4761b"
+          }
+        },
+        {
+          "titulo": "Narbutas' Dezeen Showroom products aim to enhance workplaces",
+          "medio": "Dezeen",
+          "url": "https://www.dezeen.com/2026/12/10/narbutas-office-workplace-furniture-seating-tables-dezeen-showroom/",
+          "fecha": "2026-12-10",
+          "resumen": "Lithuanian office furniture brand Narbutas has listed four of its products on Dezeen Showroom throughout 2026, including seating and acoustic panels for workplaces. Narbutas worked with Italian studio Orlandini Design on its Kopa ",
+          "idioma_original": "en",
+          "titulo_original": "Narbutas' Dezeen Showroom products aim to enhance workplaces",
+          "resumen_original": "Lithuanian office furniture brand Narbutas has listed four of its products on Dezeen Showroom throughout 2026, including seating and acoustic panels for workplaces. Narbutas worked with Italian studio Orlandini Design on its Kopa ",
+          "titulo_es": "Los productos de Narbutas en Dezeen Showroom tienen como objetivo mejorar los lugares de trabajo",
+          "resumen_es": "La marca lituana de mobiliario de oficina Narbutas ha anunciado que presentará cuatro de sus productos en Dezeen Showroom a lo largo de 2026, incluidos asientos y paneles acústicos para lugares de trabajo. Narbutas colaboró con el estudio italiano Orlandini Design en su Kopa.",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "6b495ba4761b"
+          }
+        },
+        {
+          "titulo": "CAN reimagines london terraced home through brazilian modernism and industrial metalwork",
+          "medio": "designboom",
+          "url": "https://www.designboom.com/architecture/can-london-terraced-home-brazilian-modernism-industrial-metalwork-house-tropicalia/",
+          "fecha": "2026-12-19",
+          "resumen": "pairing raw concrete, brick, and microcement with saturated kitchen cabinetry and handmade glazed tiles, house tropicália bridges two levels of a south london house via a rear extension and curved patio. \n The post  CAN reimagines",
+          "idioma_original": "en",
+          "titulo_original": "CAN reimagines london terraced home through brazilian modernism and industrial metalwork",
+          "resumen_original": "pairing raw concrete, brick, and microcement with saturated kitchen cabinetry and handmade glazed tiles, house tropicália bridges two levels of a south london house via a rear extension and curved patio. \n The post  CAN reimagines",
+          "titulo_es": "CAN reinventa una casa adosada londinense con el modernismo brasileño y la metalurgia industrial",
+          "resumen_es": "Combinando hormigón en bruto, ladrillo y microcemento con armarios de cocina de colores saturados y azulejos esmaltados hechos a mano, House Tropicália une dos plantas de una casa del sur de Londres mediante una ampliación trasera y un patio curvado. \n La publicación  CAN reinventa",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "6b495ba4761b"
+          }
+        },
+        {
+          "titulo": "sweet’n savoury studio 3D prints hingeless sunglasses that snap shut into magnetic loop",
+          "medio": "designboom",
+          "url": "https://www.designboom.com/design/sweet-n-savoury-studio-3d-print-hingeless-sunglasses-magnetic-loop-through-everything-999/",
+          "fecha": "2026-12-18",
+          "resumen": "through everything (999) is a one-piece performance sunglass printed in glass-fibre nylon, with no hinges and no screws, but magnetic temple tips. \n The post  sweet’n savoury studio 3D prints hingeless sunglasses that snap shut in",
+          "idioma_original": "en",
+          "titulo_original": "sweet’n savoury studio 3D prints hingeless sunglasses that snap shut into magnetic loop",
+          "resumen_original": "through everything (999) is a one-piece performance sunglass printed in glass-fibre nylon, with no hinges and no screws, but magnetic temple tips. \n The post  sweet’n savoury studio 3D prints hingeless sunglasses that snap shut in",
+          "titulo_es": "Sweet'n Savory Studio imprime en 3D gafas de sol sin bisagras que se cierran con un aro magnético",
+          "resumen_es": "through everything (999) son unas gafas de sol de alto rendimiento de una sola pieza impresas en nailon reforzado con fibra de vidrio, sin bisagras ni tornillos, pero con puntas de patillas magnéticas. \n La publicación  sweet’n savoury studio imprime en 3D gafas de sol sin bisagras que se cierran de golpe en",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "6b495ba4761b"
+          }
+        }
+      ],
+      "papers": [
+        {
+          "categoria": "UX",
+          "titulo": "Why You Only Need to Test with 5 Users",
+          "url": "https://www.nngroup.com/articles/why-you-only-need-to-test-with-5-users/"
+        },
+        {
+          "categoria": "Sostenibilidad",
+          "titulo": "A New Textiles Economy",
+          "url": "https://www.ellenmacarthurfoundation.org/a-new-textiles-economy"
+        },
+        {
+          "categoria": "Moda",
+          "titulo": "A New Textiles Economy",
+          "url": "https://www.ellenmacarthurfoundation.org/a-new-textiles-economy"
+        }
+      ],
+      "tutoriales": [
+        {
+          "id": "rhino-fachada-2026",
+          "herramienta": "Rhino / Grasshopper",
+          "titulo": "Construir una superficie con patrón paramétrico",
+          "creador": "Architutors",
+          "fecha": "2026-05-19",
+          "idioma": "en",
+          "nivel": "Intermedio",
+          "duracion": "15 min aprox.",
+          "objetivo": "Crea patrones paramétricos usando curvas atractoras y controla sus parámetros.",
+          "reto": "Convierte el patrón en un panel de ventilación de 20 × 20 cm, con dos grados de apertura.",
+          "url": "https://www.youtube.com/watch?v=RrQcN98w3j8",
+          "video_id": "RrQcN98w3j8",
+          "tipo": "video"
+        },
+        {
+          "id": "affinity-raw-2025",
+          "herramienta": "Affinity Photo",
+          "titulo": "Revelar una fotografía RAW con ajustes y máscaras",
+          "creador": "Practical Affinity",
+          "fecha": "2025-01-13",
+          "idioma": "en",
+          "nivel": "Intermedio",
+          "duracion": "Tutorial puntual",
+          "objetivo": "Mejora luz y color con superposiciones, máscaras y herramientas de revelado.",
+          "reto": "Edita una fotografía de un prototipo con dos zonas de exposición y compara el antes y después.",
+          "url": "https://www.youtube.com/watch?v=zmgLvaBsLcc",
+          "video_id": "zmgLvaBsLcc",
+          "tipo": "video"
+        },
+        {
+          "id": "affinity-logo-2025",
+          "herramienta": "Affinity Designer",
+          "titulo": "Crear un logotipo-emblema con vectores y texto",
+          "creador": "Design Made Simple",
+          "fecha": "2025-02-21",
+          "idioma": "en",
+          "nivel": "Inicial",
+          "duracion": "17 min",
+          "objetivo": "Combina figuras vectoriales y texto para desarrollar un emblema.",
+          "reto": "Diseña un emblema para una colección de objetos con dos colores y prepara una versión monocroma.",
+          "url": "https://www.youtube.com/watch?v=B69bLxIODcg",
+          "tipo": "video",
+          "video_id": "B69bLxIODcg"
+        },
+        {
+          "id": "blender-nodos-2026",
+          "herramienta": "Blender",
+          "titulo": "Crear paisajes paramétricos con Geometry Nodes",
+          "creador": "Ryan King Art",
+          "fecha": "2026-05-14",
+          "idioma": "en",
+          "nivel": "Intermedio",
+          "duracion": "30 min aprox.",
+          "objetivo": "Construye un terreno procedural con controles ajustables y variaciones del patrón.",
+          "reto": "Genera tres relieves diferentes y adapta uno como textura conceptual para un empaque.",
+          "url": "https://www.youtube.com/watch?v=5avrqTMYOCs",
+          "video_id": "5avrqTMYOCs",
+          "tipo": "video"
+        },
+        {
+          "id": "fusion-bloque-2026",
+          "herramienta": "Fusion",
+          "titulo": "Modelar un bloque 3D con extrusión, vaciado y redondeos",
+          "creador": "Product Design Online",
+          "fecha": "2026-03-10",
+          "idioma": "en",
+          "nivel": "Inicial",
+          "duracion": "20 min aprox.",
+          "objetivo": "Utiliza bocetos, extrusión, patrón rectangular, Shell y Fillet.",
+          "reto": "Diseña una caja modular de 60 × 40 × 25 mm y crea una segunda versión cambiando parámetros.",
+          "url": "https://www.youtube.com/watch?v=4G2E_DqQteM",
+          "video_id": "4G2E_DqQteM",
+          "tipo": "video"
+        }
+      ],
+      "tipo": "Selección automática de fuentes RSS; sin validación editorial humana"
+    },
     {
       "id": "2026-12-14",
       "publicada": "2026-12-14",
