@@ -1,6 +1,244 @@
 {
-  "ultima_actualizacion": "2026-12-21T14:12:03.469243+00:00",
+  "ultima_actualizacion": "2026-12-28T23:21:46.414381+00:00",
   "ediciones": [
+    {
+      "id": "2026-12-28",
+      "publicada": "2026-12-28",
+      "titulo": "Diseño, materia y futuro",
+      "noticias": [
+        {
+          "titulo": "Standout Furniture Designs (Beautiful, Weird or Extreme) Spotted in 2026",
+          "medio": "Core77",
+          "url": "https://www.core77.com/posts/146424/Standout-Furniture-Designs-Beautiful-Weird-or-Extreme-Spotted-in-2026",
+          "fecha": "2026-12-21",
+          "resumen": "Here's 30-odd furniture pieces we spotted this year that we can't take our eyes off of (for better or worse):  Australian furniture designer/builder Brodie Neill's beautiful  Terrane bench . At first glance it appears to be made o",
+          "idioma_original": "en",
+          "titulo_original": "Standout Furniture Designs (Beautiful, Weird or Extreme) Spotted in 2026",
+          "resumen_original": "Here's 30-odd furniture pieces we spotted this year that we can't take our eyes off of (for better or worse):  Australian furniture designer/builder Brodie Neill's beautiful  Terrane bench . At first glance it appears to be made o",
+          "titulo_es": "Diseños de muebles que destacan (bonitos, extraños o extremos) vistos en 2026",
+          "resumen_es": "Aquí tienes unas 30 piezas de mobiliario que hemos visto este año y de las que no podemos apartar la vista (para bien o para mal):  el precioso  banco Terrane  del diseñador y fabricante de muebles australiano Brodie Neill. A primera vista, parece estar hecho de",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "67391781fe7b"
+          }
+        },
+        {
+          "titulo": "40 Examples of Designers Re-Thinking Furniture in 2026",
+          "medio": "Core77",
+          "url": "https://www.core77.com/posts/146423/40-Examples-of-Designers-Re-Thinking-Furniture-in-2026",
+          "fecha": "2026-12-21",
+          "resumen": "It's always fun to watch designers re-think furniture forms that have been firmly established for centuries.  Is that really the best shape? Can I improve their function or utility? Why are they made out of material X rather than ",
+          "idioma_original": "en",
+          "titulo_original": "40 Examples of Designers Re-Thinking Furniture in 2026",
+          "resumen_original": "It's always fun to watch designers re-think furniture forms that have been firmly established for centuries.  Is that really the best shape? Can I improve their function or utility? Why are they made out of material X rather than ",
+          "titulo_es": "40 ejemplos de diseñadores que reinventan los muebles en 2026",
+          "resumen_es": "Siempre es divertido ver cómo los diseñadores replantean formas de muebles que llevan siglos firmemente establecidas.  ¿Es realmente esa la mejor forma? ¿Puedo mejorar su función o utilidad? ¿Por qué están hechos de material X en lugar de...?",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "67391781fe7b"
+          }
+        },
+        {
+          "titulo": "Design for a Low-Cost Manual Washing Machine Impacts Over 100,000 People",
+          "medio": "Core77",
+          "url": "https://www.core77.com/posts/145707/Design-for-a-Low-Cost-Manual-Washing-Machine-Impacts-Over-100000-People",
+          "fecha": "2026-12-17",
+          "resumen": "British engineer Dr. Navjot Sawhney formerly worked at Dyson as a Cost Engineer, fine-tuning both the BOM and manufacturing methods to keep costs down. He then signed up for  Engineers Without Borders , which had him do a stint in",
+          "idioma_original": "en",
+          "titulo_original": "Design for a Low-Cost Manual Washing Machine Impacts Over 100,000 People",
+          "resumen_original": "British engineer Dr. Navjot Sawhney formerly worked at Dyson as a Cost Engineer, fine-tuning both the BOM and manufacturing methods to keep costs down. He then signed up for  Engineers Without Borders , which had him do a stint in",
+          "titulo_es": "El diseño de una lavadora manual de bajo coste beneficia a más de 100 000 personas",
+          "resumen_es": "El ingeniero británico Dr. Navjot Sawhney trabajó anteriormente en Dyson como ingeniero de costes, perfeccionando tanto la lista de materiales como los métodos de fabricación para mantener bajos los costes. Posteriormente, se apuntó a  Engineers Without Borders , lo que le llevó a trabajar durante una temporada en",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "cf58bdabc2df"
+          }
+        },
+        {
+          "titulo": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
+          "medio": "designboom",
+          "url": "https://www.designboom.com/architecture/layered-ceramic-tiles-overlapping-textures-samurai-armor-yokozuna-izakaya-bar-brazil-faust-arquitetos/",
+          "fecha": "2026-12-27",
+          "resumen": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional samurai attire and japanese craftsmanship. \n The post  ",
+          "idioma_original": "en",
+          "titulo_original": "layered ceramic tiles echo overlapping textures of samurai armor inside yokozuna izakaya bar in brazil",
+          "resumen_original": "a contemporary reinterpretation of the japanese izakaya, where overlapping ceramic roof tiles, layered fabrics and expressive timber joinery draw inspiration from traditional samurai attire and japanese craftsmanship. \n The post  ",
+          "titulo_es": "Los azulejos cerámicos superpuestos evocan las texturas superpuestas de las armaduras samurái en el bar izakaya Yokozuna de Brasil",
+          "resumen_es": "Una reinterpretación contemporánea del «izakaya» japonés, donde las tejas cerámicas superpuestas, los tejidos en capas y la expresiva carpintería de madera se inspiran en el atuendo tradicional de los samuráis y en la artesanía japonesa. \n La publicación",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "cbfe850b22c9"
+          }
+        },
+        {
+          "titulo": "TOP 10 chapter stories of 2026",
+          "medio": "designboom",
+          "url": "https://www.designboom.com/design/top-10-chapter-stories-2026/",
+          "fecha": "2026-12-28",
+          "resumen": "explore 10 designboom stories from 2026, covering architecture, craft, experimental homes, material innovation, and new ways of living. \n The post  TOP 10 chapter stories of 2026  appeared first on  designboom .",
+          "idioma_original": "en",
+          "titulo_original": "TOP 10 chapter stories of 2026",
+          "resumen_original": "explore 10 designboom stories from 2026, covering architecture, craft, experimental homes, material innovation, and new ways of living. \n The post  TOP 10 chapter stories of 2026  appeared first on  designboom .",
+          "titulo_es": "Las 10 mejores historias de capítulos de 2026",
+          "resumen_es": "Descubre 10 historias de designboom de 2026, que abarcan la arquitectura, la artesanía, las viviendas experimentales, la innovación en materiales y nuevas formas de vida. \n La publicación  LAS 10 MEJORES historias de capítulos de 2026  ha aparecido primero en  designboom .",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "cf58bdabc2df"
+          }
+        },
+        {
+          "titulo": "Heirloom designs Ardan as a workplace robot \"you’ll want to hug\"",
+          "medio": "Dezeen",
+          "url": "https://www.dezeen.com/2026/12/28/heirloom-ardan-workplace-robot/",
+          "fecha": "2026-12-28",
+          "resumen": "London design studio Heirloom and Silicon Valley start-up Verne Robotics have developed a playful AI-powered robot that aims to offer a less creepy alternative to humanoid machines.  \n The post  Heirloom designs Ardan as a workpla",
+          "idioma_original": "en",
+          "titulo_original": "Heirloom designs Ardan as a workplace robot \"you’ll want to hug\"",
+          "resumen_original": "London design studio Heirloom and Silicon Valley start-up Verne Robotics have developed a playful AI-powered robot that aims to offer a less creepy alternative to humanoid machines.  \n The post  Heirloom designs Ardan as a workpla",
+          "titulo_es": "Heirloom diseña a Ardan como un robot de trabajo «al que querrás abrazar»",
+          "resumen_es": "El estudio de diseño londinense Heirloom y la «start-up» de Silicon Valley Verne Robotics han desarrollado un robot divertido impulsado por IA que pretende ofrecer una alternativa menos inquietante a las máquinas humanoides.  \n La publicación  Heirloom diseña a Ardan como un compañero de trabajo",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "ec0aae6d947a"
+          }
+        },
+        {
+          "titulo": "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
+          "medio": "Dezeen",
+          "url": "https://www.dezeen.com/2026/12/21/celsius-ovens-asko-products-appliances-lighting-furniture-dezeen-showroom/",
+          "fecha": "2026-12-21",
+          "resumen": "A high-tech, sleek oven designed to bring professional-grade cooking to the home is among the products published on Dezeen Showroom this week. Celsius Ovens by Asko Among Swedish appliance brand Asko's latest releases are its Cels",
+          "idioma_original": "en",
+          "titulo_original": "Celsius Ovens by Asko among 12 new products on Dezeen Showroom",
+          "resumen_original": "A high-tech, sleek oven designed to bring professional-grade cooking to the home is among the products published on Dezeen Showroom this week. Celsius Ovens by Asko Among Swedish appliance brand Asko's latest releases are its Cels",
+          "titulo_es": "Los hornos Celsius de Asko, entre 12 nuevos productos en Dezeen Showroom",
+          "resumen_es": "Un horno elegante y de alta tecnología diseñado para llevar la cocina de nivel profesional a los hogares es uno de los productos publicados en Dezeen Showroom esta semana. Hornos Celsius de Asko Entre los últimos lanzamientos de la marca sueca de electrodomésticos Asko se encuentran sus hornos Celsius.",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "cf58bdabc2df"
+          }
+        },
+        {
+          "titulo": "Dezeen Showroom's 10 most popular products of 2026",
+          "medio": "Dezeen",
+          "url": "https://www.dezeen.com/2026/12/18/dezeen-showrooms-10-most-popular-products-2026/",
+          "fecha": "2026-12-18",
+          "resumen": "We published over 200 products on our Showroom section this year. As part of our 2026 review, we've rounded up those that were the most popular with our readers. The selection includes seating, lighting and kitchens, ranging from ",
+          "idioma_original": "en",
+          "titulo_original": "Dezeen Showroom's 10 most popular products of 2026",
+          "resumen_original": "We published over 200 products on our Showroom section this year. As part of our 2026 review, we've rounded up those that were the most popular with our readers. The selection includes seating, lighting and kitchens, ranging from ",
+          "titulo_es": "Los 10 productos más populares de 2026 de Dezeen Showroom",
+          "resumen_es": "Este año hemos publicado más de 200 productos en nuestra sección Showroom. Como parte de nuestro repaso de 2026, hemos recopilado los que más éxito tuvieron entre nuestros lectores. La selección incluye asientos, iluminación y cocinas, que van desde",
+          "traduccion": "automática",
+          "imagen_licenciada": {
+            "tipo": "Ilustración conceptual original de FORMA",
+            "semilla": "cf58bdabc2df"
+          }
+        }
+      ],
+      "papers": [
+        {
+          "categoria": "Sostenibilidad",
+          "titulo": "A New Textiles Economy",
+          "url": "https://www.ellenmacarthurfoundation.org/a-new-textiles-economy"
+        },
+        {
+          "categoria": "Moda",
+          "titulo": "A New Textiles Economy",
+          "url": "https://www.ellenmacarthurfoundation.org/a-new-textiles-economy"
+        },
+        {
+          "categoria": "Industrial",
+          "titulo": "Design for the Real World — Victor Papanek",
+          "url": "https://www.worldcat.org/search?q=Design+for+the+Real+World+Victor+Papanek"
+        }
+      ],
+      "tutoriales": [
+        {
+          "id": "affinity-raw-2025",
+          "herramienta": "Affinity Photo",
+          "titulo": "Revelar una fotografía RAW con ajustes y máscaras",
+          "creador": "Practical Affinity",
+          "fecha": "2025-01-13",
+          "idioma": "en",
+          "nivel": "Intermedio",
+          "duracion": "Tutorial puntual",
+          "objetivo": "Mejora luz y color con superposiciones, máscaras y herramientas de revelado.",
+          "reto": "Edita una fotografía de un prototipo con dos zonas de exposición y compara el antes y después.",
+          "url": "https://www.youtube.com/watch?v=zmgLvaBsLcc",
+          "video_id": "zmgLvaBsLcc",
+          "tipo": "video"
+        },
+        {
+          "id": "affinity-logo-2025",
+          "herramienta": "Affinity Designer",
+          "titulo": "Crear un logotipo-emblema con vectores y texto",
+          "creador": "Design Made Simple",
+          "fecha": "2025-02-21",
+          "idioma": "en",
+          "nivel": "Inicial",
+          "duracion": "17 min",
+          "objetivo": "Combina figuras vectoriales y texto para desarrollar un emblema.",
+          "reto": "Diseña un emblema para una colección de objetos con dos colores y prepara una versión monocroma.",
+          "url": "https://www.youtube.com/watch?v=B69bLxIODcg",
+          "tipo": "video",
+          "video_id": "B69bLxIODcg"
+        },
+        {
+          "id": "blender-nodos-2026",
+          "herramienta": "Blender",
+          "titulo": "Crear paisajes paramétricos con Geometry Nodes",
+          "creador": "Ryan King Art",
+          "fecha": "2026-05-14",
+          "idioma": "en",
+          "nivel": "Intermedio",
+          "duracion": "30 min aprox.",
+          "objetivo": "Construye un terreno procedural con controles ajustables y variaciones del patrón.",
+          "reto": "Genera tres relieves diferentes y adapta uno como textura conceptual para un empaque.",
+          "url": "https://www.youtube.com/watch?v=5avrqTMYOCs",
+          "video_id": "5avrqTMYOCs",
+          "tipo": "video"
+        },
+        {
+          "id": "fusion-bloque-2026",
+          "herramienta": "Fusion",
+          "titulo": "Modelar un bloque 3D con extrusión, vaciado y redondeos",
+          "creador": "Product Design Online",
+          "fecha": "2026-03-10",
+          "idioma": "en",
+          "nivel": "Inicial",
+          "duracion": "20 min aprox.",
+          "objetivo": "Utiliza bocetos, extrusión, patrón rectangular, Shell y Fillet.",
+          "reto": "Diseña una caja modular de 60 × 40 × 25 mm y crea una segunda versión cambiando parámetros.",
+          "url": "https://www.youtube.com/watch?v=4G2E_DqQteM",
+          "video_id": "4G2E_DqQteM",
+          "tipo": "video"
+        },
+        {
+          "id": "rhino-fachada-2026",
+          "herramienta": "Rhino / Grasshopper",
+          "titulo": "Construir una superficie con patrón paramétrico",
+          "creador": "Architutors",
+          "fecha": "2026-05-19",
+          "idioma": "en",
+          "nivel": "Intermedio",
+          "duracion": "15 min aprox.",
+          "objetivo": "Crea patrones paramétricos usando curvas atractoras y controla sus parámetros.",
+          "reto": "Convierte el patrón en un panel de ventilación de 20 × 20 cm, con dos grados de apertura.",
+          "url": "https://www.youtube.com/watch?v=RrQcN98w3j8",
+          "video_id": "RrQcN98w3j8",
+          "tipo": "video"
+        }
+      ],
+      "tipo": "Selección automática de fuentes RSS; sin validación editorial humana"
+    },
     {
       "id": "2026-12-21",
       "publicada": "2026-12-21",
